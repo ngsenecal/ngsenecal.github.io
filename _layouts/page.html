@@ -3,11 +3,18 @@
     <head>
         <title>{{page.title}}</title>
         <style>
-            .body {
-                display: grid;
-                place-items: center;
+            body{
+                min-height:100dvh;
                 margin: 0;
-                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                background-color: black;
+            }
+            main{
+                display: flex;
+                flex:1;
+                justify-content: center;
+                align-items: center;
             }
         </style>
     </head>
@@ -16,12 +23,12 @@
         <header>
             {% include navbar.html %}
         </header>
-        <main>
-            <div class=body>
+        <main style="flex:1">
+            <div>
                 {{content}}
             </div>
         </main>
-        <footer>
+        <footer style="flex-shrink: 0;">
             {% include footer.html %}
         </footer>
     </body>
