@@ -1,29 +1,42 @@
-<!DOCTYPE html>
-<html>
-    <style>
-        @font-face {
-            font-family: "Glass_TTV";
-            src: url("/assets/files/Glass_TTY_VT220.ttf");
-        }
-        * {
-            font-family: "Glass_TTV";
-            font-weight: 100;
-            color: rgb(255,176,0);
-        }
-    </style>
-    <body>
-        <main>
-            <center>
-                <br>
-                <h1 style="margin: 0;"> neil@mcp_terminal:~$ </h1>
-                <p>
-                <a href="{{ '/' | relative_url }}">Home</a> |
-                <a href="/Blog/">Blog</a> |
-                <a href="/Projects/">Projects</a> |
-                <a href="/About/">About</a>
-                <hr style="border: 1px dashed; color: rgb(255,176,0);">
-                </p>
-            </center>
-        </main>
-    </body>
-</html>
+<style>
+    @font-face {
+        font-family: "Glass_TTV";
+        src: url("/assets/files/Glass_TTY_VT220.ttf");
+    }
+    * {
+        font-family: "Glass_TTV";
+        font-weight: 100;
+        color: rgb(255,176,0);
+    }
+    .button{
+        background-color: #000000;
+        border: 2px dotted yellow;
+        border-radius: 10px;
+        color: white;
+        padding: 15px 32px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 16px;
+        margin: 4px 2px;
+        cursor: pointer;
+        width: 150px;
+        height: 15px;
+    }
+    .button_container{
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+</style>
+
+<body>
+    <main>
+        <br>
+        <div class="button_container">
+            <a href="{{ '/' | relative_url }}" class="button">Photo Gallery</a>
+            <a href="/Projects/" class="button">Projects</a>
+            <a href="/About/" class="button">About</a>
+        </div>
+    </main>
+</body>

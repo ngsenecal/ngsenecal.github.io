@@ -3,25 +3,26 @@
     <head>
         <title>{{page.title}}</title>
         <style>
-            body {
-                background-color: black;
-                margin: 0 auto;
+            .body {
+                display: grid;
+                place-items: center;
+                margin: 0;
+                min-height: 100vh;
             }
         </style>
     </head>
-    <body>
-        <div style="height: 100vh;">
-            <header>
-                {% include navbar.html %}
-            </header>
-                <main>
-                    <div style="margin: 0 auto;">
-                        <center>{{content}}</center>   
-                    </div>
-                </main>
-            <footer>
-                {% include footer.html %}
-            </footer>
-        </div>
+
+    <body style="background-color: black;">
+        <header>
+            {% include navbar.html %}
+        </header>
+        <main>
+            <div class=body>
+                {{content}}
+            </div>
+        </main>
+        <footer>
+            {% include footer.html %}
+        </footer>
     </body>
 </html>
