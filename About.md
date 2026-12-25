@@ -12,7 +12,7 @@ permalink: /About/
             <th> </th>
         </tr>
         <tr>
-            <td style text-align="left;"> <img src="\assets\img\personPhoto.jpg" alt="pfp" style="width:256px;"> </td>
+            <td style text-align="left;"> <img src="\assets\img\profile.jpg" alt="pfp" style="width:400;"> </td>
             <td style="vertical-align:top; padding: 20px;"> <h3>
             My name is Neil Senecal, a Mechanical Engineering Student at Brigham Young University.<br> 
             My strengths lie in my problem solving abilities and my refusal to give up. As a result, I have experience in all facets of engineering: electrical, physical, and software.<br><br>
@@ -23,5 +23,6 @@ permalink: /About/
         </tr>
     </table>
     <p></p> 
+    <p>AI Usage Disclaimer: AI was consulted in designing this website, but no AI generated code was used.</p>
     <p>This website is hosted on Github and generated via Jekyll.</p>
 </center>
