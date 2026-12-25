@@ -1,0 +1,43 @@
+
+<style>
+  div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  div.gallery-item {
+    margin: 5px;
+    border: 2px solid #ccc;
+    width: 180px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  div.gallery-item:hover {
+    border: 2px solid #777;
+  }
+
+  div.gallery-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  div.gallery-item div.desc {
+    padding: 15px;
+    text-align: center;
+  }
+</style>
+
+<div class="gallery">
+  {% for entry in include.location %}
+    <div class="gallery-item">
+        {% assign year = entry.date | date: "%Y" %}
+        <a target="_blank" href="{{ '/assets/img/' | append: year | append: '/' | append: entry.img | relative_url }}">
+            <img src="{{ '/assets/img/' | append: year | append: '/' | append: entry.img | relative_url }}" alt="{{ entry.caption | default: entry.img }}" width="600" height="400">
+        </a>
+      <div class="desc">{{entry.caption}}</div>
+    </div>
+  {% endfor %}
+</div>
+<br>

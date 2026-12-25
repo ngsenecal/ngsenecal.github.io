@@ -2,6 +2,7 @@
 layout: post
 title: Stackable Drive Stand
 description: This is the page description, probably. 
+project: stackable_hdd
 tags: ['fun']
 ---
 
